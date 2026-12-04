@@ -1,0 +1,11 @@
+{
+  "name": "arakun",
+  "owner": { "name": "Arakun", "url": "https://arakun.dev" },
+  "plugins": [
+    {
+      "name": "arakun-skills",
+      "source": "./",
+      "description": "Engineering workflow skills from Arakun: issue to ready pull request, test-first, debugging, review, CI repair, handoffs, and interface design and copy."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "arakun-skills",
+  "version": "0.1.0",
+  "description": "Engineering workflow skills from Arakun: issue to ready pull request, test-first, debugging, review, CI repair, handoffs, and interface design and copy.",
+  "author": { "name": "Arakun", "url": "https://arakun.dev" },
+  "homepage": "https://github.com/ArakunHQ/arakun-skills",
+  "repository": "https://github.com/ArakunHQ/arakun-skills",
+  "license": "MIT",
+  "keywords": ["skills", "workflow", "pull-request", "tdd", "debugging", "code-review", "ci", "ux-writing", "design"]
+}
