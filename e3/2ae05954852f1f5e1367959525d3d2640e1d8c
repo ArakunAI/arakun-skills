@@ -1,0 +1,57 @@
+skills/social-post/formats.md
+  s_0eb03824ade847::t_b254b19a5d7e75 1-129
+README.md
+  s_0eb03824ade847::t_ae9e085eceeb3a 6-8,75-91,106,114-115,118-119
+skills/blog-post/formats.md
+  s_0eb03824ade847::t_c7dc8ff8f15987 1-116
+skills/repurpose/SKILL.md
+  s_0eb03824ade847::t_28081838980c20 1-77
+skills/social-post/SKILL.md
+  s_0eb03824ade847::t_a08e4dfc535b04 1-108
+  s_0eb03824ade847::t_8f8f0884057a02 109-111
+skills/social-post/scripts/post-length.sh
+  s_0eb03824ade847::t_a25e4086bf7f2d 1-116
+skills/blog-post/SKILL.md
+  s_0eb03824ade847::t_8f8f0884057a02 21-24,61-64
+  s_0eb03824ade847::t_b847dc789e5968 1-20,25-60,65-105,107-115
+  s_0eb03824ade847::t_6ed565e9f4483f 106
+skills/newsletter/SKILL.md
+  s_0eb03824ade847::t_f4219a22a7546b 1-94
+skills/launch-post/SKILL.md
+  s_0eb03824ade847::t_94f834a4844143 1-26,31-59,61,63-115
+  s_0eb03824ade847::t_bd71bee91f14d0 60,62
+  s_0eb03824ade847::t_8f8f0884057a02 27-30
+skills/social-post/platforms.md
+  s_0eb03824ade847::t_f2e25f1f1ad6f2 1-103
+skills/voice-guide/SKILL.md
+  s_0eb03824ade847::t_0fd6e2e7e9e1b8 1-103
+skills/proofread/SKILL.md
+  s_0eb03824ade847::t_8976b219d53f95 1-33,38-96,100
+  s_0eb03824ade847::t_8f8f0884057a02 34-37,97-99
+skills/proofread/checklist.md
+  s_0eb03824ade847::t_6d47228f0aec57 1-104
+skills/proofread/scripts/proof-check.sh
+  s_0eb03824ade847::t_10de79267797a0 1,3-61,63-68,71-89,91-92,95,102-111,116-125,127-149,151-202
+  s_0eb03824ade847::t_4ea7fe848fcf27 2,69-70
+  s_0eb03824ade847::t_17641350eb7bbe 62,90,93-94,96-101,112-115,126,150
+.claude-plugin/marketplace.json
+  s_0eb03824ade847::t_ae9e085eceeb3a 8
+.claude-plugin/plugin.json
+  s_0eb03824ade847::t_ae9e085eceeb3a 4,9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "e32ae05954852f1f5e1367959525d3d2640e1d8c",
+  "prompts": {},
+  "sessions": {
+    "s_0eb03824ade847": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "29b7e9e3-c7ad-4c30-bca0-058d46e7752b",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Rik Visser <rik@arakun.ai>"
+    }
+  }
+}
