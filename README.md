@@ -3,7 +3,9 @@
 The skills the [Arakun](https://arakun.dev) team's agents use every day, rewritten
 to work in any repository. They take a task from an issue to a ready pull request,
 and cover the steps in between: planning, test-first work, debugging, review, red
-CI, review comments, handoffs, and interface design and copy.
+CI, review comments, handoffs, and interface design and copy. A second set writes
+for people outside the repository: social posts, blog posts, launches,
+newsletters, and the proofreading pass before any of it goes out.
 
 Each skill reads your project's own rules first (`AGENTS.md`, `CLAUDE.md`,
 `CONTRIBUTING.md`, the pull request template) and follows them over its own. It
@@ -70,6 +72,23 @@ As a Claude Code plugin:
 | [`design-system`](skills/design-system/SKILL.md) | Adding or changing a design token or shared component |
 | [`ui-copy`](skills/ui-copy/SKILL.md) | Writing or reviewing labels, errors, empty states and other interface text |
 
+### Content and proofreading
+
+| Skill | Use it when |
+| --- | --- |
+| [`voice-guide`](skills/voice-guide/SKILL.md) | The project has no written voice, or drafts keep sounding different |
+| [`social-post`](skills/social-post/SKILL.md) | Writing a post, thread, carousel, poll or short video script for X, Bluesky, Mastodon, Threads, LinkedIn, Instagram, Reddit, YouTube, TikTok or Discord |
+| [`blog-post`](skills/blog-post/SKILL.md) | Writing an announcement, release roundup, tutorial, benchmark, postmortem, deep dive, opinion piece, case study or guide |
+| [`launch-post`](skills/launch-post/SKILL.md) | Launching on Hacker News, Product Hunt, Reddit or several channels at once |
+| [`newsletter`](skills/newsletter/SKILL.md) | Writing a newsletter or product update email |
+| [`repurpose`](skills/repurpose/SKILL.md) | Turning one release, post or talk into a set of pieces for every channel |
+| [`proofread`](skills/proofread/SKILL.md) | Checking any text before it is published: mechanics, facts, links, consistency, platform fit, safety |
+
+They read the project's voice guide first, take facts from the changelog, docs
+and releases instead of inventing them, and never publish: a person posts.
+`repurpose` plans a set of pieces and hands each to its writing skill; all of
+them end with `proofread`.
+
 ## How they fit together
 
 `lfg` is the spine. It opens or claims the issue, branches, hands the work to the
@@ -84,7 +103,7 @@ matching skill runs without `lfg`.
 ## Helpers
 
 Some skills ship small POSIX shell scripts. They need only `git`, and `gh` for
-GitHub:
+GitHub (`proof-check.sh --links` also uses `curl`):
 
 | Script | What it does |
 | --- | --- |
@@ -92,9 +111,12 @@ GitHub:
 | `anti-slop/scripts/slop-check.sh` | Lists filler words, narrating comments and debug leftovers in the lines your branch adds, its commits, or any text |
 | `pr-feedback/scripts/threads.sh` | Lists a pull request's unresolved review threads, resolves them and replies |
 | `release-notes/scripts/merged-prs.sh` | Lists the pull requests merged since the last tag |
+| `social-post/scripts/post-length.sh` | Counts each post in a draft against a platform's limit, and shows what fits before "more" |
+| `proofread/scripts/proof-check.sh` | Lists repeated words, dashes, placeholders, long sentences, unbalanced brackets, misspellings and, with `--links`, broken links |
 
 Add your project's own filler words to `.slop-words` at the repository root, one
-extended regex per line.
+extended regex per line. Add product names and terms the spelling check should
+accept to `.proof-words`, one per line.
 
 ## Contributing
 
