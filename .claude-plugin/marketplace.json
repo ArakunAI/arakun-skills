@@ -5,7 +5,7 @@
     {
       "name": "arakun-skills",
       "source": "./",
-      "description": "Engineering workflow skills from Arakun: issue to ready pull request, test-first, debugging, review, CI repair, handoffs, and interface design and copy."
+      "description": "Workflow skills from Arakun: issue to ready pull request, test-first, debugging, review, CI repair, handoffs, interface design and copy, plus social posts, blog posts, launches, newsletters and proofreading."
     }
   ]
 }
